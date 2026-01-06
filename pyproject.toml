@@ -1,0 +1,25 @@
+[project]
+name = "pstat3d"
+version = "0.1.0"
+description = ".pstat call graph 3D 查看器（本地 FastAPI + React）"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+pstat3d = "pstat3d.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pstat3d"]

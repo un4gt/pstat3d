@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Serena（本地工具元数据）
+.serena/
+
+# uv cache（本仓库内临时缓存）
+.uv-cache/
+
+# Frontend（bun/vite）
+frontend/node_modules/
+frontend/.vite/
+frontend/.tmp/
+bun.lockb
+rename_a.txt
+main.py
